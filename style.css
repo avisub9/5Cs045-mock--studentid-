@@ -1,0 +1,18 @@
+h1 {
+ text-align: center;
+ color: green;
+ text-decoration: underline;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+
+body {
+	background-color: lightgray;
+}
+
+
